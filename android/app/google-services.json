@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983835576847",
+    "project_id": "my-chat-225a0",
+    "storage_bucket": "my-chat-225a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983835576847:android:6411f08eeb2cc51daeb17a",
+        "android_client_info": {
+          "package_name": "com.groisman.chat_buddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkSWZRjdfSo_VKIBoNjxMSkpxO0h1_bVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
